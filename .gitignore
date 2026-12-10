@@ -1,0 +1,12 @@
+# Secrets: never commit these
+.env
+*.key
+
+# Python files that are generated automatically
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# The vector database we will generate on Day 6
+chroma_db/
