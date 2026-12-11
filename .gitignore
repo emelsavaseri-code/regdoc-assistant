@@ -10,3 +10,6 @@ venv/
 
 # The vector database we will generate on Day 6
 chroma_db/
+
+# Downloaded FINMA circulars: public documents, but no copies in the repo
+data/*.pdf
