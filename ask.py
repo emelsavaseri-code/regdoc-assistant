@@ -2,6 +2,7 @@ import sys
 
 import anthropic
 
+from citations import format_sources
 from prompting import SYSTEM_PROMPT, build_user_message
 from retrieve import retrieve
 
@@ -28,10 +29,13 @@ def main():
 
     question = " ".join(sys.argv[1:])
     response, hits = answer_question(question)
+    answer = response.content[0].text
 
     print("Question:", question)
     print("\nAnswer:")
-    print(response.content[0].text)
+    print(answer)
+    print("\nSources:")
+    print(format_sources(answer, hits))
     print(
         f"\n(tokens in: {response.usage.input_tokens}, "
         f"out: {response.usage.output_tokens}, stop: {response.stop_reason})"
