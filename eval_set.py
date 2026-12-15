@@ -50,10 +50,7 @@ TESTS = [
         "question": "Which Swiss bank has had the most operational risk incidents?",
         "refusal": True,
     },
-    {
-        "question": "Which Swiss bank has had the most operational risk incidents?",
-        "refusal": True,
-    },
+    
     {
         "question": "What must the institution define as part of the BCP?",
         "keywords": ["drp"],
