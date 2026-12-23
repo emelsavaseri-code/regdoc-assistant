@@ -13,3 +13,5 @@ chroma_db/
 
 # Downloaded FINMA circulars: public documents, but no copies in the repo
 data/*.pdf
+
+eval_report.txt
